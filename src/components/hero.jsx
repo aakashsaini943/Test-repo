@@ -4,7 +4,7 @@ const Hero = () => {
   return (
     <main className='hero container'>
       <div className="hero-content">
-        <h1>YOUR FEET DESERVE THE BEST</h1>
+        <h1>Just Bcoz You Deserve better </h1>
         <p>
           Step into style and comfort with our latest footwear collection. Designed to turn heads and built to move with you .
         </p>
